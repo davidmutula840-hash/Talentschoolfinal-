@@ -1,0 +1,366 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <title>About Us | Talent School Musembe</title>
+
+  <!-- SEO -->
+  <meta name="description" content="Learn more about Talent School Musembe – our story, academics, boarding facilities, life skills, sports, leadership, scholarships and commitment to nurturing every child's talent." />
+  <meta name="keywords" content="Talent School Musembe, CBC School Kenya, Boarding School, Scholarships, Life Skills, Sports Academy" />
+  <meta name="author" content="Talent School Musembe" />
+  <meta name="robots" content="index, follow" />
+  <link rel="canonical" href="https://talentschoolmusembe.com/about.html" />
+
+  <!-- Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;700&display=swap" rel="stylesheet">
+
+  <style>
+    :root{
+      --primary:#5a058f;
+      --accent:#f5c14a;
+      --neutral:#ffffff;
+      --text:#222;
+      --bg:#fbfbfb;
+      --muted:#666;
+    }
+
+    *{box-sizing:border-box}
+    body,html{margin:0;padding:0;font-family:'Poppins',sans-serif;background:var(--bg);color:var(--text); overflow-x: hidden;}
+    h1,h2,h3,h4{font-family:'Playfair Display',serif}
+    a{text-decoration:none;color:inherit}
+    img,video{max-width:100%;display:block}
+
+/* ================= HEADER ================= */
+ header {
+      position: sticky; top:0; z-index:1000;
+      background: var(--neutral); display:flex; justify-content:center; box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+    }
+    .header-inner { max-width:1200px; width:100%; display:flex; align-items:center; justify-content:space-between; padding:12px 16px; }
+
+    .logo { display:flex; align-items:center; gap:10px; }
+    .logo img { width:50px; height:50px; object-fit:cover; }
+    .logo h1 { font-size:18px; margin:0; color: var(--primary); letter-spacing:0.2px; }
+    header { border-bottom: 1px solid rgba(0,0,0,0.04); }
+
+    nav ul { display:flex; list-style:none; gap:18px; align-items:center; margin:0; padding:0; }
+    nav a { padding:8px 12px; border-radius:6px; font-weight:600; }
+    nav a:hover { background: rgba(106,13,173,0.1); }
+
+    /* Dropdown */
+    .dropdown { position:relative; }
+    .dropdown > button {
+      all:unset; cursor:pointer; font-weight:600; padding:8px 12px; border-radius:6px;
+    }
+    .dropdown-menu {
+      position:absolute; top:calc(100% + 6px); left:0; background:white; min-width:200px;
+      border-radius:8px; box-shadow:0 8px 20px rgba(0,0,0,0.15); display:none; padding:6px 0;
+      z-index:2000;
+    }
+    .dropdown-menu a { display:block; padding:8px 14px; color: var(--primary); font-weight:500; }
+    .dropdown-menu a:hover { background: rgba(106,13,173,0.05); }
+
+    /* Mobile */
+    .menu-toggle { display:none; background: var(--primary); color:white; border:none; padding:8px 12px; border-radius:6px; cursor:pointer; }
+    @media (max-width:900px){
+      nav ul { display:none; position:absolute; top:70px; right:16px; background:white; flex-direction:column; border-radius:6px; padding:12px; box-shadow:0 8px 20px rgba(0,0,0,0.15);}
+      nav ul.show { display:flex; }
+      .menu-toggle { display:inline-block; }
+      .dropdown-menu { position: static; box-shadow:none; margin-top:0; }
+    }
+
+
+    /* Buttons */
+    .btn{
+      background:var(--primary);
+      color:white;
+      padding:10px 20px;
+      border-radius:999px;
+      font-weight:600;
+      display:inline-block;
+      transition:.25s;
+      box-shadow:0 6px 18px rgba(90,5,143,.15);
+      border: none;
+    }
+    .btn-outline{
+      background:white;
+      color:var(--primary);
+      border:2px solid var(--primary)
+    }
+    .btn:hover{transform:translateY(-2px)}
+
+    /* Layout */
+    section{max-width:1200px;margin:50px auto;padding:0 16px}
+    section h2{color:var(--primary)}
+    p{color:var(--muted);line-height:1.8}
+
+    /* Hero */
+    .hero{text-align:center}
+    .hero video{
+      width:300px;height:300px;border-radius:50%;
+      border:6px solid var(--primary);
+      object-fit:cover;background:#ddd;margin:auto
+    }
+    .hero-actions{margin-top:20px;display:flex;gap:14px;justify-content:center;flex-wrap:wrap}
+
+    /* Cards */
+    .card-row{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:22px}
+    .content-card{
+      background:white;padding:22px;border-radius:14px;
+      box-shadow:0 8px 22px rgba(0,0,0,.08)
+    }
+    .content-card img{
+      border-radius:14px;border:4px solid var(--primary);
+      background:#ddd;margin-bottom:12px; width: 100%; object-fit: cover;
+    }
+
+    /* CTA */
+.cta-section{
+  background:linear-gradient(135deg,var(--primary),var(--secondary));
+  color:white;
+  text-align:center;
+  padding:80px 20px;
+  margin-top: 60px;
+}
+.cta-section h2 { color: var(--accent); font-size: 2.5rem; }
+.cta-section p { font-size: 1.2rem; max-width: 600px; margin: 0 auto 30px auto; opacity: 0.9; }
+
+.cta-buttons a{
+  background-color: #5a058f;
+  color: #ffffff;
+  padding:14px 30px;
+  border-radius:40px;
+  font-weight:700;
+  margin:6px;
+  display:inline-block;
+  transition: all 0.3s ease;
+}
+.cta-buttons a:hover { transform: scale(1.05); background: #fff; }
+
+
+    /* Principal */
+    .principal{display:grid;grid-template-columns:1fr 2fr;gap:28px;align-items:center}
+    .principal img{
+      width:230px;height:230px;border-radius:50%;
+      border:5px solid var(--primary);background:#ddd;margin:auto; object-fit: cover;
+    }
+    @media(max-width:800px){
+      .principal{grid-template-columns:1fr;text-align:center}
+    }
+
+    /* Social */
+    .social{display:flex;gap:14px;justify-content:center;margin:40px 0}
+    .social a{width:44px;height:44px;display:flex;align-items:center;justify-content:center;border-radius:8px}
+    .social a:hover{background:rgba(90,5,143,.08)}
+    .social img{width:22px;height:22px}
+
+    /* Footer */
+    footer{background:var(--primary);color:white;padding:40px 16px}
+    .footer-inner{max-width:1200px;margin:auto;display:flex;gap:40px;flex-wrap:wrap;justify-content:space-between}
+    footer a{color:white; line-height: 2;}
+    .footer-bottom{text-align:center;margin-top:30px;font-size:13px;opacity:.85; border-top: 1px solid rgba(255,255,255,0.1); padding-top: 20px;}
+
+    /* Floating */
+    .floating-contact{position:fixed;right:20px;bottom:20px;display:flex;flex-direction:column;gap:12px; z-index: 100;}
+    .float-btn{width:52px;height:52px;border-radius:50%;display:flex;align-items:center;justify-content:center;box-shadow:0 8px 20px rgba(0,0,0,.15)}
+    .float-btn.phone{background:linear-gradient(135deg,#5a058f,#6a0dad)}
+    .float-btn.whatsapp{background:#25D366}
+  </style>
+</head>
+
+<body>
+
+<div class="nav-overlay" id="navOverlay"></div>
+
+<header>
+<div class="header-inner">
+  <a href="index.html" class="logo">
+    <img src="assets/images/logo.jpg" alt="Logo">
+    <h2 style="margin:0; font-size: 1.2rem;">Talent School Musembe</h2>
+  </a>
+
+  <button class="menu-toggle" id="menuToggle" aria-label="Open Menu">☰</button>
+
+  <nav>
+    <ul id="navMenu">
+      <button id="menuClose" class="menu-close" aria-label="Close Menu">✕</button>
+      <li><a href="index.html">Home</a></li>
+      <li><a href="about.html" class="active">About</a></li>
+      <li class="dropdown">
+        <a href="#">Academics ▾</a>
+        <div class="dropdown-menu">
+          <a href="kindergarten.html">Kindergarten</a>
+          <a href="primary.html">Primary</a>
+          <a href="junior.html">Junior Secondary</a>
+          <a href="senior.html">Senior School</a>
+        </div>
+      </li>
+      <li><a href="talent-labs.html">Talent Labs</a></li>
+      <li><a href="sports.html">Sports</a></li>
+      <li><a href="gallery.html">Gallery</a></li>
+      <li><a href="admissions.html">Admissions</a></li>
+      <li><a href="contact.html">Contact</a></li>
+      <li><a href="apply.html" class="btn" style="color:white; margin: 10px 20px;">Enroll Now</a></li>
+    </ul>
+  </nav>
+</div>
+</header>
+
+<main>
+
+<!-- HERO -->
+<section class="hero">
+  <video autoplay muted loop playsinline>
+    <source src="assets/video/hero2.mp4" type="video/mp4">
+  </video>
+  <h2>Every Child Has a Talent</h2>
+  <p>
+    At Talent School Musembe, we believe that every learner is gifted. Our role is to discover,
+    nurture and guide each child’s academic ability, character and talent in a safe,
+    supportive and values-driven environment.
+  </p>
+</section>
+
+<!-- OUR STORY -->
+<section>
+  <h2>Our Story</h2>
+  <p>
+    Founded in 2009, Talent School Musembe began as a small private institution with a clear mission:
+    to provide quality education while recognising and nurturing the unique abilities of every child.
+    From its early days offering kindergarten and lower primary classes, the school has grown steadily
+    into a comprehensive learning community offering CBC education from PP1 to Grade 9 and the 8-4-4
+    system for current Form 2 to Form 4 learners.
+  </p>
+  <p>
+    The school is fully approved by the Ministry of Education to offer Senior School
+    (Grade 10–12), marking an important milestone in our journey of growth and excellence.
+  </p>
+</section>
+
+<!-- PRINCIPAL -->
+<section class="principal">
+  <img src="assets/images/principal.jpeg" alt="Principal">
+  <div>
+    <h2>From the Principal’s Desk</h2>
+    <p>
+      “Talent School Musembe is truly a better place to be — a nurturing environment where every
+      learner is supported to grow and excel. Through personalised learning and achievement-based
+      guidance, we cater for all learners, including those with special needs.”
+    </p>
+  </div>
+</section>
+
+<!-- TEACHING STAFF -->
+<section>
+  <h2>Our Teaching Staff</h2>
+  <div class="card-row">
+    <div class="content-card">
+      <img src="assets/images/teachingstaff.jpeg" alt="Teaching Staff">
+      <h3>Qualified & Passionate Educators</h3>
+      <p>
+        At Talent School Musembe, we believe that great teachers are the foundation of great schools.
+        Our educators are qualified, experienced and deeply committed to the holistic development of each learner.
+      </p>
+    </div>
+  </div>
+</section>
+
+<!-- LIFE SKILLS & SPORTS -->
+<section>
+  <h2>Life Skills & Sports</h2>
+  <div class="card-row">
+    <div class="content-card">
+      <img src="assets/images/lifeskills.jpg" alt="Life Skills Training">
+      <h3>Life Skills & Vocational Training</h3>
+      <p>
+        Beyond academics, we equip learners with practical skills for independent living and
+        entrepreneurship. Our vocational programmes build confidence and open pathways to meaningful careers.
+      </p>
+    </div>
+    <div class="content-card">
+      <img src="assets/images/sports.jpeg" alt="Sports Academy">
+      <h3>Elite Sports Programmes</h3>
+      <p>
+        Our sports academy provides structured coaching in football, athletics, volleyball,
+        netball and handball, building fitness and discipline.
+      </p>
+    </div>
+  </div>
+
+  <div class="cta-buttons">
+    <a href="admissions.html">Enroll Now</a>
+    <a href="scholarships.html">Scholarships</a>
+  </div>
+</section>
+
+<!-- SOCIAL -->
+ <section class="social">
+    <a href="https://www.facebook.com/share/r/1BFa1o6P69/" target="_blank" rel="noopener">
+        <!-- SVG Icon for Facebook -->
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="#5a058f"><path d="M14 13.5h2.5l1-4H14v-2c0-1.03 0-2 2-2h1.5V2.14c-.326-.043-1.557-.14-2.857-.14C11.928 2 10 3.657 10 6.7v2.8H7v4h3V22h4v-8.5z"/></svg>
+    </a>
+    <a href="https://www.instagram.com/musembetalentschool/" target="_blank" rel="noopener">
+        <!-- SVG Icon for Instagram -->
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="#5a058f"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/></svg>
+    </a>
+    <a href="https://www.tiktok.com/@talent.media?_r=1&_t=ZS-93iu8GNgYtO" target="_blank" rel="noopener">
+        <!-- SVG Icon for TikTok -->
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="#5a058f"><path d="M12.525.02c1.31-.02 2.61-.01 3.91-.02.08 1.53.63 3.09 1.75 4.17 1.12 1.11 2.7 1.62 4.24 1.79v4.03c-1.44-.05-2.89-.35-4.2-.97-.57-.26-1.1-.59-1.62-.93v6.16c0 2.52-1.12 4.84-2.9 6.48-1.48 1.37-3.43 2.16-5.5 2.16-4.35 0-7.89-3.53-7.89-7.89 0-4.35 3.54-7.89 7.89-7.89.32 0 .64.02.95.04v3.98c-.28-.05-.57-.08-.87-.08-2.15 0-3.9 1.74-3.9 3.9s1.75 3.9 3.9 3.9c2.15 0 3.9-1.75 3.9-3.9v-15c1.32-.02 2.65-.02 3.98-.02z"/></svg>
+    </a>
+    <a href="https://youtube.com/@talentschoolproductions?si=9stm7ApWztg01-nB" target="_blank" rel="noopener">
+         <!-- SVG Icon for Youtube -->
+         <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="#5a058f"><path d="M19.615 3.184c-3.604-.246-11.631-.245-15.23 0-3.897.266-4.356 2.62-4.385 8.816.029 6.185.484 8.549 4.385 8.816 3.6.245 11.626.246 15.23 0 3.897-.266 4.356-2.62 4.385-8.816-.029-6.185-.484-8.549-4.385-8.816zm-10.615 12.816v-8l8 3.993-8 4.007z"/></svg>
+    </a>
+  </section>
+</main>
+
+<footer>
+  <div class="footer-inner">
+    <div>
+      <h4>Quick Links</h4>
+      <a href="about.html">About Us</a><br>
+      <a href="admissions.html">Admissions</a><br>
+      <a href="contact.html">Contact Us</a>
+    </div>
+    <div>
+      <h4>Contact</h4>
+      <p>Phone: +254 738 934 938<br>Email: admin@talentschool.ac.ke</p>
+    </div>
+  </div>
+  <div class="footer-bottom">© 2026 Talent School Musembe. All Rights Reserved.</div>
+</footer>
+
+<div class="floating-contact">
+  <a href="tel:+254738934938" class="float-btn phone"><img src="assets/icons/phone.svg" width="20" alt="Phone"></a>
+  <a href="https://wa.me/254738934938" class="float-btn whatsapp"><img src="assets/icons/whatsapp.svg" width="20" alt="WhatsApp"></a>
+</div>
+
+<script>
+  const toggle = document.getElementById("menuToggle");
+  const nav = document.getElementById("navMenu");
+  const closeBtn = document.getElementById("menuClose");
+
+  // Open menu
+  toggle.addEventListener("click", () => {
+    nav.classList.add("show");
+  });
+
+  // Close menu
+  closeBtn.addEventListener("click", () => {
+    nav.classList.remove("show");
+  });
+
+  // Close menu AFTER clicking a link (do NOT block navigation)
+  document.querySelectorAll("#navMenu a").forEach(link => {
+    link.addEventListener("click", () => {
+      nav.classList.remove("show");
+    });
+  });
+</script>
+
+
+
+</body>
+</html>
